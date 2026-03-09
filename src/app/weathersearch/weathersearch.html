@@ -1,0 +1,13 @@
+<div class="input-group mb-3">
+  <input
+    type="text"
+    [(ngModel)]="cityName"
+    name="cityName"
+    placeholder="Enter city name"
+    class="form-control"
+    (keyup.enter)="searchCity()"
+  />
+  <button type="button" (click)="searchCity()" class="btn btn-primary">
+    Search
+  </button>
+</div>

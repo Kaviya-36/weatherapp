@@ -1,0 +1,37 @@
+/* Weather card container */
+.weather-card {
+  max-width: 450px;
+  margin: 1.5rem auto;
+  padding: 1.5rem 2rem;
+  background-color: #f8f9fa;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: box-shadow 0.3s ease;
+}
+
+/* Card hover effect */
+.weather-card:hover {
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* Title styling */
+.weather-card h3 {
+  margin-bottom: 1rem;
+  color: #0d6efd; /* Bootstrap primary blue */
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+/* Paragraph styling */
+.weather-card p {
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+  color: #495057; /* Bootstrap text color */
+}
+
+.weather-card p strong {
+  color: #212529;
+  font-weight: 600;
+}

@@ -1,0 +1,24 @@
+/* Header styling */
+.app-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #0d6efd; /* Bootstrap primary color */
+  margin-top: 2rem;
+  font-weight: 600;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Last searched city */
+.last-city {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #495057;
+  margin-top: 0.5rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Bold city name */
+.last-city b {
+  color: #212529;
+  font-weight: 600;
+}
